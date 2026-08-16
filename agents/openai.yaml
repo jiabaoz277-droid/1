@@ -1,0 +1,13 @@
+interface:
+  display_name: 简历生成与优化
+  short_description: 生成、定向改写、翻译并审阅中英文求职简历与职业履历文档
+  default_prompt: 使用 $build-resume 根据我的经历和目标岗位生成一份专业简历。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
